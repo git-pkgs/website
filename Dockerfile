@@ -1,4 +1,4 @@
-FROM ghcr.io/gohugoio/hugo:v0.172.3 AS builder
+FROM ghcr.io/gohugoio/hugo:v0.173.0 AS builder
 
 WORKDIR /project
 COPY --chown=hugo:hugo . .
