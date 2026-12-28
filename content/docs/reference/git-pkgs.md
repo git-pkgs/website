@@ -13,9 +13,9 @@ potential security vulnerabilities.
 ### Options
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-  -h, --help                 help for git-pkgs
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+  -h, --help[=true|false]                 help for git-pkgs
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```

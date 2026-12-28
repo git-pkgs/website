@@ -16,20 +16,20 @@ git-pkgs integrity [flags]
 ### Options
 
 ```
-  -b, --branch string      Branch to query (default: current branch)
-  -c, --commit string      Check integrity at specific commit (default: HEAD)
-      --drift              Only show packages with integrity drift
-  -e, --ecosystem string   Filter by ecosystem
-  -f, --format string      Output format: text, json (default "text")
-  -h, --help               help for integrity
-      --registry           Check integrity against package registry
+  -b, --branch string           Branch to query (default: current branch)
+  -c, --commit string           Check integrity at specific commit (default: HEAD)
+      --drift[=true|false]      Only show packages with integrity drift
+  -e, --ecosystem string        Filter by ecosystem
+  -f, --format string           Output format: text, json (default "text")
+  -h, --help[=true|false]       help for integrity
+      --registry[=true|false]   Check integrity against package registry
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```

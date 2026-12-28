@@ -16,20 +16,21 @@ git-pkgs list [flags]
 ### Options
 
 ```
-  -b, --branch string      Branch to query (default: current branch)
-      --commit string      Commit SHA to show dependencies at (default: HEAD)
-  -e, --ecosystem string   Filter by ecosystem
-  -f, --format string      Output format: text, json (default "text")
-  -h, --help               help for list
-  -m, --manifest string    Filter by manifest path
-  -t, --type string        Filter by dependency type (runtime, development, etc.)
+  -b, --branch string       Branch to query (default: current branch)
+      --commit string       Commit SHA to show dependencies at (default: HEAD)
+  -e, --ecosystem string    Filter by ecosystem
+  -f, --format string       Output format: text, json (default "text")
+  -h, --help[=true|false]   help for list
+  -m, --manifest string     Filter by manifest path
+      --purl string         Package URL format: full, minimal (default "full")
+  -t, --type string         Filter by dependency type (runtime, development, etc.)
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```

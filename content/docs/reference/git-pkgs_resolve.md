@@ -27,21 +27,21 @@ git-pkgs resolve [flags]
 ### Options
 
 ```
-      --dry-run             Show what would be run without executing
-  -e, --ecosystem string    Filter to specific ecosystem
-  -x, --extra stringArray   Extra arguments to pass to package manager
-  -f, --format string       Output format: text, json (default "text")
-  -h, --help                help for resolve
-  -m, --manager string      Override detected package manager (takes precedence over -e)
-      --raw                 Print raw manager output instead of parsed JSON
-  -t, --timeout duration    Timeout for resolve operation (default 5m0s)
+      --dry-run[=true|false]   Show what would be run without executing
+  -e, --ecosystem string       Filter to specific ecosystem
+  -x, --extra stringArray      Extra arguments to pass to package manager
+  -f, --format string          Output format: text, json (default "text")
+  -h, --help[=true|false]      help for resolve
+  -m, --manager string         Override detected package manager (takes precedence over -e)
+      --raw[=true|false]       Print raw manager output instead of parsed JSON
+  -t, --timeout duration       Timeout for resolve operation (default 5m0s)
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```
