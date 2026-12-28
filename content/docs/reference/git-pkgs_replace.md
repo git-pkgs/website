@@ -23,23 +23,23 @@ git-pkgs replace <package> [version] [flags]
 ### Options
 
 ```
-      --drop                Remove an existing replacement
-      --dry-run             Show what would be run or edited without executing
-  -e, --ecosystem string    Filter to specific ecosystem
-  -x, --extra stringArray   Extra arguments to pass to package manager
-      --git string          Redirect dependency to a git repository
-  -h, --help                help for replace
-  -m, --manager string      Override detected package manager (takes precedence over -e)
-      --path string         Redirect dependency to a local path
-      --ref string          Git branch, tag, or revision for --git
-  -t, --timeout duration    Timeout for replace operation (default 5m0s)
+      --drop[=true|false]      Remove an existing replacement
+      --dry-run[=true|false]   Show what would be run or edited without executing
+  -e, --ecosystem string       Filter to specific ecosystem
+  -x, --extra stringArray      Extra arguments to pass to package manager
+      --git string             Redirect dependency to a git repository
+  -h, --help[=true|false]      help for replace
+  -m, --manager string         Override detected package manager (takes precedence over -e)
+      --path string            Redirect dependency to a local path
+      --ref string             Git branch, tag, or revision for --git
+  -t, --timeout duration       Timeout for replace operation (default 5m0s)
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```

@@ -17,23 +17,23 @@ git-pkgs diff [from..to] [flags]
 ### Options
 
 ```
-      --by string          Match dependencies by: manifest, ecosystem (default "manifest")
-  -e, --ecosystem string   Filter by ecosystem
-  -f, --format string      Output format: text, json (default "text")
-      --from string        Starting commit (default: HEAD)
-  -h, --help               help for diff
-      --kind string        Filter by manifest kind: manifest, lockfile
-      --stat               Show aggregate dependency change counts
-      --summary            Show aggregate dependency change counts
-      --to string          Ending commit (default: working tree)
-  -t, --type string        Filter by dependency type (runtime, development, etc.)
+      --by string              Match dependencies by: manifest, ecosystem (default "manifest")
+  -e, --ecosystem string       Filter by ecosystem
+  -f, --format string          Output format: text, json (default "text")
+      --from string            Starting commit (default: HEAD)
+  -h, --help[=true|false]      help for diff
+      --kind string            Filter by manifest kind: manifest, lockfile
+      --stat[=true|false]      Show aggregate dependency change counts
+      --summary[=true|false]   Show aggregate dependency change counts
+      --to string              Ending commit (default: working tree)
+  -t, --type string            Filter by dependency type (runtime, development, etc.)
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```

@@ -23,20 +23,20 @@ git-pkgs install [flags]
 ### Options
 
 ```
-      --dry-run             Show what would be run without executing
-  -e, --ecosystem string    Filter to specific ecosystem
-  -x, --extra stringArray   Extra arguments to pass to package manager
-      --frozen              Fail if lockfile would change (CI mode)
-  -h, --help                help for install
-  -m, --manager string      Override detected package manager (takes precedence over -e)
-  -t, --timeout duration    Timeout for install operation (default 10m0s)
+      --dry-run[=true|false]   Show what would be run without executing
+  -e, --ecosystem string       Filter to specific ecosystem
+  -x, --extra stringArray      Extra arguments to pass to package manager
+      --frozen[=true|false]    Fail if lockfile would change (CI mode)
+  -h, --help[=true|false]      help for install
+  -m, --manager string         Override detected package manager (takes precedence over -e)
+  -t, --timeout duration       Timeout for install operation (default 10m0s)
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --color string         When to colorize output: auto, always, never (default "auto")
-      --include-submodules   Include git submodules when scanning for manifests
-  -p, --pager                Use pager for output
-  -q, --quiet                Suppress non-essential output
+      --color string                      When to colorize output: auto, always, never (default "auto")
+      --include-submodules[=true|false]   Include git submodules when scanning for manifests
+  -p, --pager[=true|false]                Use pager for output
+  -q, --quiet[=true|false]                Suppress non-essential output
 ```
